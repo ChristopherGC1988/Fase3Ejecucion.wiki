@@ -1,5 +1,4 @@
-## Guía de contribución para usuarios
-## Quieres ser parte del desarrollo
+### Quieres ser parte del desarrollo
 ***
 ### Primero que nada quiero comentarte como funciona la incorporación.
 
