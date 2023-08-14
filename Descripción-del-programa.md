@@ -1,0 +1,1 @@
+## Es un sistema que permite controlar en el inventario la entrada y salida de mercancía de la fabrica T-SER-MEX
