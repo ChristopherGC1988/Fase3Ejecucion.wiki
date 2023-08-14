@@ -1,18 +1,18 @@
 ## Servidores de aplicación
 ### Spring Boot
->2.7.14
+>Versión 2.7.14
 ### Web API
-> 7.0
+>Versión 7.0
 ### Maven.plugins
-> 3.1
+>Versión 3.1
 ### Base de datos MySQL
-> 8.0.27
+>Versión 8.0.27
 ### Apache Tomcat
-> 9.0.78
+>Versión 9.0.78
 ### Apache NetBeans
-> NetBeans 12.1
+>NetBeans Versión 12.1
 
-> JDK 1.8
+> JDK Versión 1.8
 ### Dependencias
 > Spring Web: para crear aplicaciones web, incluidas RESTful, utilizando Spring MVC. 
 
@@ -24,5 +24,5 @@
 
 >Spring Session WEB: Proporciona una API e implementaciones para administrar la información de la sesión del usuario.
 
-### Versión de Java
-> 8.0
+### Java
+>Versión 8.0
