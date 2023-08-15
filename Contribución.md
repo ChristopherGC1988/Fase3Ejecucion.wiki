@@ -38,11 +38,27 @@ Se incorporan las ideas y desarrollos de la aplicación, los cambios serán envi
 * Dar click derecho y crear nuevo Branch
 * Escriba el Nombre del nuevo Branch.
 * Da click en crear Branch.
+***
+![image](https://github.com/ChristopherGC1988/Fase3Ejecucion/assets/141608209/6fa158f0-6400-47e2-9dff-e232cca0da24)
 
 
+### Enviar el pull request 
+Los pull requests son la forma de contribuir a un proyecto grupal o de código abierto.
 
+* Realiza cambios en el proyecto.
+* Seleccione el proyecto y de click derecho.
+* Diríjase la opción Git.
+* Seleccione Commit y realizar el comentario.
+* Dar Aceptar.
+* Diríjase nuevamente a la opción Git.
+* Seleccione Remote / Push para enviarlo al repositorio.
+* Seleccione la opción develop para unificar a los proyectos del equipo.
+* Seleccione el branch master para modificar el proyecto final.
+* Se a enviado un pull request al administrador para que este verifique la información.
+***
+ ![image](https://github.com/ChristopherGC1988/Fase3Ejecucion/assets/141608209/307f4377-c28c-4bf0-9f14-dacd2dac0dd4)
 
-
-Enviar el pull request 
-
-Esperar a hacer el merge.
+### Esperar a hacer el merge.
+* Una vez verificado y aceptado.
+* Diríjase a la rama master para unificar el los cambios.
+* El administrador enviara la respuesta de integración. 
